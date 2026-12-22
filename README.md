@@ -25,6 +25,23 @@ Currently finishing the Applied Programmer track, graduating 2026. I'm not a gen
 
 ---
 
+## 🎬 S.Y.N.A.P.S.E on Video
+
+<div align="center">
+
+<a href="https://kirilov07.github.io/S.Y.N.A.P.S.E/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/synapse.jpg">
+    <img src="assets/synapse.webp" width="720" alt="Preview of the S.Y.N.A.P.S.E videos: the device opens, the AI recognizes a lemon, and eight diffusers release their scents">
+  </picture>
+</a>
+
+**[Watch the videos](https://kirilov07.github.io/S.Y.N.A.P.S.E/)** &nbsp;|&nbsp; **[See the project](https://github.com/kirilov07/S.Y.N.A.P.S.E)**
+
+</div>
+
+---
+
 ## 🌐 Socials
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kikokirilov207@gmail.com)
